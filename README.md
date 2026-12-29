@@ -31,3 +31,7 @@ Android developer building **PHONEBUNKER** — a device security and management 
   <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
   <img alt="3D contribution graph" src="./profile-3d-contrib/profile-green-animate.svg">
 </picture>
+
+## ✈️ Jet Heatmap
+
+![Jet heatmap animation](./dist/github-jet.svg)
