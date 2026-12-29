@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-light.svg">
-  <img alt="Amarjeet Paswan" src="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-light.svg?v=3">
+  <img alt="Amarjeet Paswan" src="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-light.svg?v=3">
 </picture>
 
 # Hi, I'm Amarjeet Paswan 👋
