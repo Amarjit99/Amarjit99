@@ -63,6 +63,8 @@ Android developer building **PHONEBUNKER** — a device security and management 
 </div>
 
 <div align="center">
+  <a href="https://www.linkedin.com/in/amarjeet-p-0a5062222/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  &nbsp;&nbsp;
   <a href="https://www.instagram.com/ananyakp11/"><img src="https://img.shields.io/badge/Instagram-0A101F?style=for-the-badge&logo=instagram&logoColor=A78BFA&labelColor=0A101F" alt="Instagram"></a>
   &nbsp;&nbsp;
   <a href="https://dev.to/amarjit99"><img src="https://img.shields.io/badge/Dev.to-0A101F?style=for-the-badge&logo=devdotto&logoColor=22D3EE&labelColor=0A101F" alt="Dev.to"></a>
