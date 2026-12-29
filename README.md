@@ -72,6 +72,10 @@ Cyber security and network security researcher, SOC analyst, and Android develop
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
 </div>
 
+<div align="center">
+  <img src="./radar.svg" width="480" alt="Animated GitHub activity radar">
+</div>
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
