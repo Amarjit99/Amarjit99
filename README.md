@@ -23,3 +23,11 @@ Android developer building **PHONEBUNKER** — a device security and management 
 
 - GitHub: [@Amarjit99](https://github.com/Amarjit99)
 - Dev.to: [@amarjit99](https://dev.to/amarjit99)
+
+## 📊 My GitHub in 3D
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
+  <img alt="3D contribution graph" src="./profile-3d-contrib/profile-green-animate.svg">
+</picture>
