@@ -50,6 +50,13 @@ Android developer building **PHONEBUNKER** — a device security and management 
   <img alt="Jet heatmap animation" src="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/dark.svg">
 </picture>
 
+## 🚀 Featured Projects
+
+| Project | What it does |
+|---|---|
+| **PHONEBUNKER** | Android anti-theft & device management for individuals, groups and organizations — Kotlin app, NestJS backend, React admin |
+| [**awesome-android-device-security**](https://github.com/Amarjit99/awesome-android-device-security) | Curated Android device-security resources: MDM, anti-theft, app lock, device admin |
+
 ## 🛠️ Tech Stack
 
 <div align="center">
