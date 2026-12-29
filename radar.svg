@@ -4,17 +4,17 @@
 @keyframes glow{from{opacity:.55}to{opacity:1}}
 .label{font-family:'JetBrains Mono',Consolas,monospace;font-size:17px;fill:#94A3B8}
 .grid{fill:none;stroke:#475569;stroke-dasharray:4 4;opacity:.6}
-.shape{fill:#10B981;fill-opacity:.45;stroke:#10B981;stroke-width:3;transform-origin:300px 280px;animation:pulse 2.4s ease-in-out infinite}
+.shape{stroke-linejoin:round;fill:#10B981;fill-opacity:.45;stroke:#10B981;stroke-width:3;transform-origin:300px 280px;animation:pulse 2.4s ease-in-out infinite}
 @keyframes pulse{0%,100%{transform:scale(.92)}50%{transform:scale(1.05)}}
 .dot{fill:#22D3EE;animation:blink 1.2s ease-in-out infinite alternate}
 @keyframes blink{from{opacity:.3}to{opacity:1}}
 </style>
 <text class="title" x="300" y="42" text-anchor="middle">My GitHub Activity</text>
-<polygon class="grid" points="300,110 462,228 400,418 200,418 138,228"/>
-<polygon class="grid" points="300,155 420,242 374,383 226,383 180,242"/>
-<polygon class="grid" points="300,200 378,257 348,348 252,348 222,257"/>
-<polygon class="grid" points="300,245 336,271 322,314 278,314 264,271"/>
-<polygon class="shape" points="300,205 345,262 330,340 255,340 225,255"/>
+<circle class="grid" cx="300" cy="280" r="170"/>
+<circle class="grid" cx="300" cy="280" r="128"/>
+<circle class="grid" cx="300" cy="280" r="85"/>
+<circle class="grid" cx="300" cy="280" r="43"/>
+<path class="shape" d="M300,205 Q345,230 345,262 Q345,310 330,340 Q292,362 255,340 Q222,300 225,255 Q255,215 300,205 Z"/>
 <circle class="dot" cx="300" cy="205" r="5"/><circle class="dot" cx="345" cy="262" r="5"/><circle class="dot" cx="330" cy="340" r="5"/><circle class="dot" cx="255" cy="340" r="5"/><circle class="dot" cx="225" cy="255" r="5"/>
 <text class="label" x="300" y="95" text-anchor="middle">Commit</text>
 <text class="label" x="478" y="232">Issue</text>
