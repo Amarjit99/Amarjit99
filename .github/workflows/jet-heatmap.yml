@@ -18,11 +18,19 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Generate SVG
+      - name: Generate dark SVG
         env:
           GH_USERNAME: ${{ github.repository_owner }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          OUTPUT_PATH: dist/github-jet.svg
+          OUTPUT_PATH: dark.svg
+          THEME: dark
+        run: node generate.mjs
+      - name: Generate light SVG
+        env:
+          GH_USERNAME: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUTPUT_PATH: light.svg
+          THEME: light
         run: node generate.mjs
       - name: Commit and push if changed
         run: |
