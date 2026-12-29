@@ -3,6 +3,10 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-light.svg?v=3">
   <img alt="Amarjeet Paswan" src="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-light.svg?v=3">
 </picture>
+<div align="center">
+  <img src="./typing.svg" alt="Android Developer · Device Security · Building PHONEBUNKER">
+</div>
+
 
 # Hi, I'm Amarjeet Paswan 👋
 
