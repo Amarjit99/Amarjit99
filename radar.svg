@@ -8,10 +8,14 @@
 @keyframes pulse{0%,100%{transform:scale(.92)}50%{transform:scale(1.05)}}
 .dot{fill:#22D3EE;animation:blink 1.2s ease-in-out infinite alternate}
 @keyframes blink{from{opacity:.3}to{opacity:1}}
-.spin{transform-origin:300px 300px;animation:spin 24s linear infinite}
-@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 </style>
-<defs><path id="circlePath" d="M300,300 m-205,0 a205,205 0 1,1 410,0 a205,205 0 1,1 -410,0"/></defs>
+<defs>
+<path id="arcCommit" d="M232,118 A205,205 0 0,1 368,118"/>
+<path id="arcIssue" d="M448,205 A205,205 0 0,1 492,330"/>
+<path id="arcPull" d="M430,470 A205,205 0 0,1 330,502"/>
+<path id="arcReview" d="M270,502 A205,205 0 0,1 170,470"/>
+<path id="arcRepo" d="M108,330 A205,205 0 0,1 152,205"/>
+</defs>
 <text class="title" x="300" y="38" text-anchor="middle">My GitHub Activity</text>
 <circle class="grid" cx="300" cy="300" r="170"/>
 <circle class="grid" cx="300" cy="300" r="128"/>
@@ -19,7 +23,9 @@
 <circle class="grid" cx="300" cy="300" r="43"/>
 <path class="shape" d="M300,225 Q345,250 345,282 Q345,330 330,360 Q292,382 255,360 Q222,320 225,275 Q255,235 300,225 Z"/>
 <circle class="dot" cx="300" cy="225" r="5"/><circle class="dot" cx="345" cy="282" r="5"/><circle class="dot" cx="330" cy="360" r="5"/><circle class="dot" cx="255" cy="360" r="5"/><circle class="dot" cx="225" cy="275" r="5"/>
-<g class="spin">
-<text class="label"><textPath xlink:href="#circlePath" startOffset="0%">Commit • Issue • PullReq • Review • Repo • </textPath></text>
-</g>
+<text class="label"><textPath xlink:href="#arcCommit" startOffset="50%" text-anchor="middle">Commit</textPath></text>
+<text class="label"><textPath xlink:href="#arcIssue" startOffset="50%" text-anchor="middle">Issue</textPath></text>
+<text class="label"><textPath xlink:href="#arcPull" startOffset="50%" text-anchor="middle">PullReq</textPath></text>
+<text class="label"><textPath xlink:href="#arcReview" startOffset="50%" text-anchor="middle">Review</textPath></text>
+<text class="label"><textPath xlink:href="#arcRepo" startOffset="50%" text-anchor="middle">Repo</textPath></text>
 </svg>
