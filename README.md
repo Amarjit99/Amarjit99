@@ -79,7 +79,7 @@ Cyber security and network security researcher, SOC analyst, and Android develop
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Amarjit99&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies">
+  <img src="https://github-profile-trophy.vercel.app/?username=Amarjit99&theme=tokyonight&no-frame=true&margin-w=6&column=7" alt="GitHub trophies">
 </div>
 
 ## 🔥 Contribution Streak
