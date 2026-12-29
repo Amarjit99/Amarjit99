@@ -72,6 +72,12 @@ Android developer building **PHONEBUNKER** — a device security and management 
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
 </div>
 
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Amarjit99&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies">
+</div>
+
 ## 🔥 Contribution Streak
 
 <div align="center">
