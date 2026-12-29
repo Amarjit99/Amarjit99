@@ -4,7 +4,7 @@
   <img alt="Amarjeet Paswan" src="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-light.svg?v=4">
 </picture>
 <div align="center">
-  <img src="./typing.svg" alt="Cyber Security Researcher · SOC Analyst · Building PHONEBUNKER">
+  <img src="./typing.svg?v=2" alt="Cyber Security Researcher · SOC Analyst · Building PHONEBUNKER">
 </div>
 
 
