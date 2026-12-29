@@ -34,4 +34,8 @@ Android developer building **PHONEBUNKER** — a device security and management 
 
 ## ✈️ Jet Heatmap
 
-![Jet heatmap animation](./dist/github-jet.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/light.svg">
+  <img alt="Jet heatmap animation" src="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/dark.svg">
+</picture>
