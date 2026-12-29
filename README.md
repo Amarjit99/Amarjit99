@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-light.svg">
+  <img alt="Amarjeet Paswan" src="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-light.svg">
+</picture>
+
 # Hi, I'm Amarjeet Paswan 👋
 
 Android developer building **PHONEBUNKER** — a device security and management app for individuals, groups and organizations. Anti-theft protection, app lock, SIM-change alerts, location safety and device health checks, designed to work locally on the phone first.
@@ -39,3 +45,25 @@ Android developer building **PHONEBUNKER** — a device security and management 
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/light.svg">
   <img alt="Jet heatmap animation" src="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/dark.svg">
 </picture>
+
+## 🔥 Contribution Streak
+
+<div align="center">
+  <img width="100%" src="https://streak-stats.demolab.com/?user=Amarjit99&hide_border=true&background=0A101F&stroke=22D3EE&ring=A78BFA&fire=10B981&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&titleColor=22D3EE&card_width=1180" alt="GitHub streak stats">
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/output/github-snake.svg">
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Amarjit99/Amarjit99/output/github-snake.svg">
+  </picture>
+</div>
+
+<div align="center">
+  <a href="https://www.instagram.com/ananyakp11/"><img src="https://img.shields.io/badge/Instagram-0A101F?style=for-the-badge&logo=instagram&logoColor=A78BFA&labelColor=0A101F" alt="Instagram"></a>
+  &nbsp;&nbsp;
+  <a href="https://dev.to/amarjit99"><img src="https://img.shields.io/badge/Dev.to-0A101F?style=for-the-badge&logo=devdotto&logoColor=22D3EE&labelColor=0A101F" alt="Dev.to"></a>
+</div>
