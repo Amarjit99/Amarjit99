@@ -34,7 +34,9 @@ Cyber security and network security researcher, SOC analyst, and Android develop
 - GitHub: [@Amarjit99](https://github.com/Amarjit99)
 - Dev.to: [@amarjit99](https://dev.to/amarjit99)
 
-## 📊 My GitHub in 3D
+<div align="center">
+  <img src="./title-3d.svg" alt="My GitHub in 3D">
+</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-season-animate.svg">
