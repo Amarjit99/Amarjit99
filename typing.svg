@@ -1,10 +1,12 @@
-<svg viewBox="0 0 800 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cyber Security Researcher, SOC Analyst, Building PHONEBUNKER">
+<svg viewBox="0 0 900 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cyber Security, Network Security Researcher, SOC Analyst, Android Developer, Building PHONEBUNKER">
 <style>
-.t{font-family:'JetBrains Mono',Consolas,monospace;font-size:26px;font-weight:bold;fill:#22D3EE}
-.l1{animation:s 9s infinite}.l2{animation:s 9s infinite;animation-delay:3s;opacity:0}.l3{animation:s 9s infinite;animation-delay:6s;opacity:0}
-@keyframes s{0%{opacity:0}4%{opacity:1}29%{opacity:1}33%{opacity:0}100%{opacity:0}}
+.t{font-family:'JetBrains Mono',Consolas,monospace;font-size:26px;font-weight:bold;fill:#22D3EE;opacity:0}
+.l1{animation:s 15s infinite}.l2{animation:s 15s infinite;animation-delay:3s}.l3{animation:s 15s infinite;animation-delay:6s}.l4{animation:s 15s infinite;animation-delay:9s}.l5{animation:s 15s infinite;animation-delay:12s}
+@keyframes s{0%{opacity:0}3%{opacity:1}17%{opacity:1}20%{opacity:0}100%{opacity:0}}
 </style>
-<text class="t l1" x="400" y="38" text-anchor="middle">Cyber Security Researcher</text>
-<text class="t l2" x="400" y="38" text-anchor="middle">SOC Analyst</text>
-<text class="t l3" x="400" y="38" text-anchor="middle">Building PHONEBUNKER</text>
+<text class="t l1" x="450" y="38" text-anchor="middle">Cyber Security</text>
+<text class="t l2" x="450" y="38" text-anchor="middle">Network Security Researcher</text>
+<text class="t l3" x="450" y="38" text-anchor="middle">SOC Analyst</text>
+<text class="t l4" x="450" y="38" text-anchor="middle">Android Developer</text>
+<text class="t l5" x="450" y="38" text-anchor="middle">Building PHONEBUNKER</text>
 </svg>
