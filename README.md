@@ -1,22 +1,22 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-light.svg?v=3">
-  <img alt="Amarjeet Paswan" src="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-light.svg?v=3">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-light.svg?v=4">
+  <img alt="Amarjeet Paswan" src="https://raw.githubusercontent.com/Amarjit99/Amarjit99/main/banner-light.svg?v=4">
 </picture>
 <div align="center">
-  <img src="./typing.svg" alt="Android Developer · Device Security · Building PHONEBUNKER">
+  <img src="./typing.svg" alt="Cyber Security Researcher · SOC Analyst · Building PHONEBUNKER">
 </div>
 
 
 # Hi, I'm Amarjeet Paswan 👋
 
-Android developer building **PHONEBUNKER** — a device security and management app for individuals, groups and organizations. Anti-theft protection, app lock, SIM-change alerts, location safety and device health checks, designed to work locally on the phone first.
+Cyber security and network security researcher, SOC analyst, and Android developer building **PHONEBUNKER** — a device security and management app for individuals, groups and organizations. Anti-theft protection, app lock, SIM-change alerts, location safety and device health checks, designed to work locally on the phone first.
 
 ## What I work on
 
 - 🔐 **Android device security** — anti-theft, app lock, intruder alerts, device-owner and enterprise management
 - 📱 **Kotlin Android apps** with local-first design
-- 🛡️ **Cyber security & network security** — learning and building in the open
+- 🛡️ **Cyber security & network security research** — threat detection, SOC analysis, security monitoring
 - 🤝 **Open source collaboration** — merged contributions to community projects
 
 ## Featured
