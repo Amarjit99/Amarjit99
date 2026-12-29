@@ -75,7 +75,7 @@ Cyber security and network security researcher, SOC analyst, and Android develop
 </div>
 
 <div align="center">
-  <img src="./radar.svg?v=3" width="480" alt="Animated GitHub activity radar">
+  <img src="./radar.svg?v=4" width="480" alt="Animated GitHub activity radar">
 </div>
 
 ## 🏆 GitHub Trophies
