@@ -18,6 +18,8 @@ import path from "node:path";
 const USERNAME = process.env.GH_USERNAME;
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
 const OUTPUT = process.env.OUTPUT_PATH || "dist/github-jet.svg";
+const THEME = (process.env.THEME || "dark").toLowerCase();
+const BG = THEME === "light" ? "#ffffff" : "#0d1117";
 const COLS = 34; // weeks shown, matches the reference design
 const ROWS = 7;
 const CELL = 11;
@@ -221,7 +223,7 @@ function buildSvg(weeks) {
   const { bullets, blasts } = buildBulletsAndBlasts(targets);
 
   return `<svg viewBox="0 0 ${WIDTH} ${HEIGHT}" xmlns="http://www.w3.org/2000/svg">
-<rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" fill="#0d1117"/>
+<rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" fill="${BG}"/>
 ${buildStars()}
 <g id="grid">
 ${buildGrid(cells, targets)}</g>
